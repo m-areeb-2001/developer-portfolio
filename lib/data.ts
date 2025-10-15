@@ -39,12 +39,12 @@ export const links = [
 
 export const experiencesData = [
   {
-    title: "Full Stack Developer (Remote)",
+    title: "Software Engineer (Remote)",
     company: "Rehani Soko",
     link: "https://rehanisoko.com/",
-    location: "Washington, DC",
+    location: "Washington D.C, USA",
     description:
-      "I worked as a full-stack developer for 2 years on RehaniSoko, a platform that simplifies real estate financing by connecting buyers, banks, and agents — streamlining mortgages and property discovery.",
+      "I am currently working as a Software Engineer developing a cutting-edge real estate platform using Vue.js and Django REST Framework. I focus on building seamless user flows, optimizing performance, and ensuring robust API integration to deliver an intuitive, high-performance experience transforming Africa’s property market.",
     icon: React.createElement(CgWorkAlt),
     date: "02/2023 - Present",
   },
@@ -54,17 +54,28 @@ export const experiencesData = [
     link: "https://www.algorithm.com.pk/",
     location: "Karachi, Pakistan",
     description:
-      "I worked as a Software Engineer for 6 months on Algorithm Consulting PVT, a company that provides have its own product about Wind Mill Monitoring System.",
+      "Developed and maintained a dynamic ASP.NET application, enhancing features, fixing issues, and optimizing performance in collaboration with senior developers. Contributed to scalable backend services and responsive frontend interfaces.",
     icon: React.createElement(CgWorkAlt),
     date: "05/2024 - 10/2024",
   },
   {
-    title: "Full Stack Developer (Remote)",
-    company: "Monarca Jewels",
-    link: "https://www.monarcajewels.com/",
-    location: "Ontario, Canada (Remote)",
+    title: "Machine Learning Engineer (Remote)",
+    company: "Crosswing Inc.",
+    link: "https://crosswing.com/",
+    location: "Ontario, Canada",
     description:
-      "I worked as part of Monarca Jewels’ in-house tech team, where I built the company website using the MERN stack. The store leverages Demand Forecasting and AI-powered chatbots to enhance customer engagement, and this role marked the start of my web development journey.",
+      "Worked on demand forecasting by designing and implementing machine learning models using BlockRNN, CatBoost, and XGBoost to predict customer needs accurately. Improved inventory planning and resource allocation through data-driven insights and enhanced forecasting precision.",
+    icon: React.createElement(CgWorkAlt),
+    date: "02/2023 - 04/2024",
+  },
+
+  {
+    title: "Software Engineer (Remote)",
+    company: "My AskAI",
+    link: "https://www.myaskai.com/",
+    location: "London, England",
+    description:
+      "I worked on the frontend development using ReactJS, focusing on integrating and consuming APIs. My main responsibility was to build a responsive and user-friendly interface for seamless interaction with the backend services.",
     icon: React.createElement(CgWorkAlt),
     date: "09/2022 - 01/2023",
   },
@@ -73,9 +84,9 @@ export const experiencesData = [
     title: "Software Engineer (Remote)",
     company: "Profecia Links",
     link: "https://profecialinks.com/",
-    location: "Deria, Dubai",
+    location: "Deira, Dubai",
     description:
-      "•Based in Dubai, the software house's project, Import.io, specializes in large-scale web data extraction. This organization is adept at harvesting and processing web information efficiently. I have contributed to this project by working on it.",
+      "Worked at a Dubai-based software house on Import.io, a large-scale web data extraction platform. Initially handled client support tickets for existing extractors, then advanced to the DLVR team, creating new custom extractors from scratch for clients.",
     icon: React.createElement(CgWorkAlt),
     date: "04/2021 - 08/2022",
   },
